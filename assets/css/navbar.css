@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background-color: #f8f9fa;
+}
+
+.navbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 15px 0;
+  width: 100%;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  width: 100%;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.col-logo {
+  flex: 1;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.col-menu {
+  flex: 2;
+  display: flex;
+  justify-content: center;
+}
+
+.col-actions {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: #111827;
+  cursor: pointer;
+}
+
+.logo-dot {
+  color: #ff5722; 
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 32px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #4b5563;
+  font-size: 15px;
+  font-weight: 500;
+  transition: color 0.2s ease-in-out;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.nav-links a:hover {
+  color: #111827;
+}
+
+.arrow {
+  border: solid #4b5563;
+  border-width: 0 2px 2px 0;
+  display: inline-block;
+  padding: 2.5px;
+  transform: rotate(45deg);
+  margin-left: 4px;
+  margin-bottom: 3px;
+  transition: border-color 0.2s;
+}
+
+.nav-links a:hover .arrow {
+  border-color: #111827;
+}
+
+.btn-login {
+  text-decoration: none;
+  color: #111827;
+  font-size: 15px;
+  font-weight: 600;
+  transition: opacity 0.2s;
+}
+
+.btn-login:hover {
+  opacity: 0.7;
+}
+
+.btn-signup {
+  text-decoration: none;
+  color: #111827;
+  font-size: 14px;
+  font-weight: 600;
+  border: 1px solid #111827;
+  padding: 10px 22px;
+  border-radius: 8px;
+  transition: all 0.2s ease-in-out;
+  white-space: nowrap;
+}
+
+.btn-signup:hover {
+  background-color: #111827;
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .col-menu {
+    display: none;
+  }
+  .col-logo, .col-actions {
+    flex: auto;
+  }
+}
